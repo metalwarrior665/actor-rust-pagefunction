@@ -1,0 +1,13 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Rust Input Function Example output",
+    "description": "The Actor compiles the user-provided Rust `page_function`, runs it on the parsed HTML of the input `url`, and stores its return value in the default dataset. The item shape is defined entirely by the `page_function` input.",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Results",
+            "description": "Output of the user-provided `page_function` for the single input `url`. If the function returns a JSON array, each array element becomes one dataset item; any other JSON value becomes a single item. Fields depend completely on the page function. With the prefilled example function, there is one item with fields: `title` (text of the page's `<title>`, or null), `header` (text of the first `<h1>`, or null), `companies_using_apify` (array of `alt` texts of the logo images inside `.Logos__container`).",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}

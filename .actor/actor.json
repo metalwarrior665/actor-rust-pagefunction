@@ -3,5 +3,6 @@
 	"name": "rust-playgrounx",
 	"version": "0.0",
 	"buildTag": "latest",
-	"environmentVariables": {}
+	"environmentVariables": {},
+	"output": "./output_schema.json"
 }
